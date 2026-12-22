@@ -1,0 +1,13 @@
+# Build output
+/dist/
+__pycache__/
+*.pyc
+
+# Internal notes and working files
+/docs/
+/tests/repro/
+/WINDOWS_LINUX_QA_*
+/EASY_POLYCOUNT_QA_*
+*.before-*
+/store/*
+!/store/featured.png

@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "easy_polycount"
+version = "1.0.0"
+name = "Easy Polycount"
+tagline = "Per-object polygon count list and budget checker"
+maintainer = "Chiba Seal Lab"
+type = "add-on"
+tags = ["Mesh", "Game Engine"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Export polygon count tables as CSV to user-chosen folders"
